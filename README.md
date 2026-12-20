@@ -1,2 +1,26 @@
-# Verity-Bedrock-v1.08
-Verity Minecraft Bedrock Addon v1.08 for version 26.66
+# Verity Bedrock Addon v1.08
+
+Простой мод **Verity** для Minecraft Bedrock Edition.
+
+## Версия
+- Addon: **v1.08**
+- Минимальная версия движка: `1.21.100`
+- Подходит для Bedrock 1.26.x (включая **26.66**)
+
+## Описание
+Verity — жёлтый смайлик-питомец со шкалой злости. Умеет разговаривать, помогать игроку и давать предметы.
+
+## Как установить
+1. Скачай файл **Verity_v1.08.mcaddon** (он есть в этом репозитории / прикреплён в чате).
+2. Открой файл — Minecraft сам импортирует Behavior Pack и Resource Pack.
+3. Создай новый мир или зайди в настройки существующего.
+4. Включи эксперимент **Beta APIs**.
+5. Активируй пакеты:
+   - **Verity BP v1.08**
+   - **Verity RP v1.08**
+
+## Состав
+- Behavior Pack (скрипты + entity)
+- Resource Pack (модели, текстуры, анимации)
+
+Репозиторий: https://github.com/bogdanwe211-bit/Verity-Bedrock-v1.08
